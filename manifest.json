@@ -1,0 +1,27 @@
+{
+  "name": "ホゴシャカレンダー｜保護者向けの月間行事予定カレンダー",
+  "short_name": "ホゴシャカレンダー",
+  "description": "月：年・月をえらぶ。祝日・振替休日・国民の休日は自動（春分・秋分も計算）。行事：1行に1つ「14 授業参観」「14 2年 校外学習 🍱弁当」「20-24 個人面談」（期間）。学年：全校・1年・2年・3年（色分け）。マーク：🍱弁当・🚫給食なし",
+  "id": "/hogosha-calendar/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
